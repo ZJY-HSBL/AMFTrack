@@ -1,8 +1,6 @@
 # AMFTrack — Adaptive Motion-Feature Tracking
 
-> 中文 / English 双语仓库。面向复杂交通场景的自适应运动—特征融合多目标跟踪系统。
-
-AMFTrack（Adaptive Motion-Feature Tracking）将 **YOLOv8、OSNet、FSA 自适应遗忘卡尔曼滤波、CIoU 关联度量、GFModel 轨迹特征融合与匈牙利匹配** 组织成统一的多目标跟踪流水线。仓库提供训练、推理、MOTChallenge 格式评估、视频可视化、ONNX 导出、单元测试和合成数据自检。
+基于 YOLOv8 和 OSNet 的行人多目标跟踪算法，使用自适应遗忘卡尔曼滤波估计运动状态，结合 CIoU 和轨迹特征完成关联。支持 MOTChallenge 格式评估与 ONNX 导出。
 
 ## 中文简介
 
