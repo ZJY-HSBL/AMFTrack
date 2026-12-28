@@ -1,14 +1,14 @@
 # GitHub Repository Description / GitHub 仓库简介
 
 中文：
-> AMFTrack：面向复杂交通场景的自适应运动—特征融合多目标跟踪系统，融合 YOLOv8、OSNet、FSA、CIoU、GFModel 与匈牙利数据关联。
+> 基于 YOLOv8 与 OSNet 的行人多目标跟踪，使用自适应卡尔曼滤波、CIoU 与轨迹特征进行关联。
 
 English:
-> AMFTrack: Adaptive Motion-Feature Tracking for complex traffic scenes, integrating YOLOv8, OSNet, FSA, CIoU, GFModel and Hungarian data association.
+> Pedestrian multi-object tracking with YOLOv8, OSNet, adaptive Kalman filtering, CIoU and trajectory features.
 
 推荐仓库名 / Suggested repository name:
 
-`amftrack`
+`AMFTrack`
 
 推荐 Topics / Suggested topics:
 
