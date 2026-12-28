@@ -4,7 +4,7 @@
 
 ## 中文简介
 
-复杂交通场景中的行人跟踪容易受到遮挡、尺度变化、非线性运动和相似外观干扰。AMFTrack 采用分阶段建模：
+跟踪流程如下：
 
 1. **YOLOv8 检测器**：逐帧定位行人；
 2. **OSNet 外观编码器**：提取多尺度 ReID 特征；
@@ -17,7 +17,7 @@
 
 ## English Overview
 
-AMFTrack (Adaptive Motion-Feature Tracking) is a modular pedestrian multi-object tracking system for complex traffic scenes. The pipeline combines:
+The pedestrian tracking pipeline combines:
 
 1. **YOLOv8** for pedestrian detection;
 2. **OSNet** for omni-scale appearance representation;
